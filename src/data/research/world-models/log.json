@@ -58,7 +58,7 @@
       "Read the first paper on the list, 1509.03580 (SINDy, sparse identification of nonlinear dynamics), and marked it read."
     ],
     "found": [
-      "The sparse approach is what stood out: fit only the few terms that matter and get a compact, readable model of the system."
+      "The sparse approach is what stood out: fit only the few terms that matter and get a simple model of the system, which should hopefully run very efficiently on lightweight systems."
     ],
     "papers_added": [],
     "open_questions": [],

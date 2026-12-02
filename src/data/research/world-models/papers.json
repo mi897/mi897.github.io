@@ -11,7 +11,7 @@
     "note": "Fit a sparse equation to joint data: the smallest world model. Start here to see what 'learn the physics' means when the state is just angle and velocity. Its closing section is titled \"Discussion\" and is used as the conclusion.",
     "status": "read",
     "added": "2026-12-02",
-    "my_notes": "An interesting start. What I liked most is that it discovers a sparse model of the system: only a few terms govern the dynamics, so the result is a short equation I can read, not a black box.\n\nI want to explore this for building world models of my own systems, and then add each world model to its controller so the controller can do model predictive control."
+    "my_notes": "An interesting start. What I liked most is that it discovers a sparse model of the system: only a few terms govern the dynamics, so it stays a simple model that will hopefully run very efficiently on lightweight systems.\n\nI want to explore this for building world models of my own systems, and then add each world model to its controller so the controller can do model predictive control."
   },
   {
     "arxiv_id": "1906.01563",
