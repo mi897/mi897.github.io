@@ -1,0 +1,54 @@
+[
+  {
+    "date": "2026-12-02",
+    "title": "Setting up the topic",
+    "did": [
+      "Chose a learning path that starts with low-dimensional systems (one joint: angle, velocity, motor command) and widens to latent world models from pixels and JEPA.",
+      "Collected 29 papers in six groups, ordered as a reading path. Titles, authors, dates and abstracts were taken from each paper's arXiv page.",
+      "The notes on each paper say why it is on the list. They are my own framing, written before reading the papers.",
+      "Later the same day, added the closing section of each paper, extracted from its arXiv PDF. 16 of the 29 have a section titled Conclusion; the other 13 end with a Discussion, or in one case \"Lessons, Opportunities, and Risks\", and that section is used instead (each such paper says so in its note). Two-column PDFs mix up text order, so I repaired the broken ones by hand; the wording is as published, but a reading pass against the PDFs is still worth doing."
+    ],
+    "found": [],
+    "papers_added": [
+      "1509.03580",
+      "1906.01563",
+      "2003.04630",
+      "1907.04490",
+      "1712.09707",
+      "1708.02596",
+      "1805.12114",
+      "1906.08253",
+      "1606.07419",
+      "1506.07365",
+      "1901.08652",
+      "1710.06537",
+      "1803.10122",
+      "1811.04551",
+      "1912.01603",
+      "2010.02193",
+      "2301.04104",
+      "2206.14176",
+      "1610.00696",
+      "2203.04955",
+      "2310.16828",
+      "1911.08265",
+      "2105.04906",
+      "2301.08243",
+      "2404.08471",
+      "2506.09985",
+      "2411.04983",
+      "1612.00222",
+      "2002.09405"
+    ],
+    "open_questions": [
+      "For a single joint, what should the state be: angle and velocity only, or also motor current, temperature and backlash? How much of the actuator's behaviour does an ideal rigid-body model miss?",
+      "Is it better to learn the dynamics f(state, action) directly, put physics in as a prior (Lagrangian or Hamiltonian networks), or learn only the residual on top of a known model?",
+      "How does LeCun's proposal (predicting in representation space, planning by optimising actions against a cost) differ in practice from Dreamer or TD-MPC style latent planning?"
+    ],
+    "next_steps": [
+      "Read LeCun's position paper 'A Path Towards Autonomous Machine Intelligence' (OpenReview, not on arXiv) and add it to the list.",
+      "Simulate a pendulum or a single motor-driven joint, fit a model from (state, action, next state) data, and plan with MPC through it.",
+      "Add conclusions for the papers as they are read, and set their status."
+    ]
+  }
+]

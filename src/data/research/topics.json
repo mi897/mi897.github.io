@@ -5,5 +5,12 @@
     "summary": "Groups of robots that talk to each other and work out who does what, with no central controller and no fixed leader. Formations, and asymmetric two-robot manipulation such as one holding a bottle while the other unscrews the cap.",
     "started": "2026-11-10",
     "scope": "arXiv papers, roughly Nov 2021 to Nov 2026"
+  },
+  {
+    "slug": "world-models",
+    "title": "World models",
+    "summary": "Learned models of how the world responds to actions, the idea Yann LeCun has been arguing for. Starting small: a robot joint, where a signal to the motor driver changes the joint's state in ways physics constrains, and a learned model of that is used to plan the next motion. Then scaling up to latent and JEPA-style models.",
+    "started": "2026-12-02",
+    "scope": "arXiv papers, starting from 2015 so the physics-prior and control background is included"
   }
 ]
