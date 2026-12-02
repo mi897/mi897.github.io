@@ -23,9 +23,9 @@
     "abstract": "Even though neural networks enjoy widespread use, they still struggle to learn the basic laws of physics. How might we endow them with better inductive biases? In this paper, we draw inspiration from Hamiltonian mechanics to train models that learn and respect exact conservation laws in an unsupervised manner. We evaluate our models on problems where conservation of energy is important, including the two-body problem and pixel observations of a pendulum. Our model trains faster and generalizes better than a regular neural network. An interesting side effect is that our model is perfectly reversible in time.",
     "conclusion": "Whereas Hamiltonian mechanics is an old and well-established theory, the science of deep learning is still in its infancy. Whereas Hamiltonian mechanics describes the real world from first principles, deep learning does so starting from data. We believe that Hamiltonian Neural Networks, and models like them, represent a promising way of bringing together the strengths of both approaches.",
     "note": "Learn energy instead of dynamics. A one-joint pendulum is the natural test bed. Its closing section is titled \"Discussion\" and is used as the conclusion.",
-    "status": "unread",
+    "status": "read",
     "added": "2026-12-02",
-    "my_notes": ""
+    "my_notes": "I feel like this one forces the model to fit the Hamiltonian equations. A good thing I picked up from it was finally studying and understanding Lagrangians and Hamiltonians."
   },
   {
     "arxiv_id": "2003.04630",
@@ -37,9 +37,9 @@
     "abstract": "Accurate models of the world are built upon notions of its underlying symmetries. In physics, these symmetries correspond to conservation laws, such as for energy and momentum. Yet even though neural network models see increasing use in the physical sciences, they struggle to learn these symmetries. In this paper, we propose Lagrangian Neural Networks (LNNs), which can parameterize arbitrary Lagrangians using neural networks. In contrast to models that learn Hamiltonians, LNNs do not require canonical coordinates, and thus perform well in situations where canonical momenta are unknown or difficult to compute. Unlike previous approaches, our method does not restrict the functional form of learned energies and will produce energy-conserving models for a variety of tasks. We test our approach on a double pendulum and a relativistic particle, demonstrating energy conservation where a baseline approach incurs dissipation and modeling relativity without canonical coordinates where a Hamiltonian approach fails. Finally, we show how this model can be applied to graphs and continuous systems using a Lagrangian Graph Network, and demonstrate it on the 1D wave equation.",
     "conclusion": "We have introduced a new class of neural networks, Lagrangian Neural Networks, which can learn arbitrary Lagrangians. In contrast to models that learn Hamiltonians, these models do not require canonical coordinates and thus perform well in situations where canonical momenta are unknown or difficult to compute. To evaluate our model, we showed that it could effectively conserve total energy on a complex physical system: the double pendulum. We showed that our model could learn non-trivial canonical momenta on a task where Hamiltonian learning struggles. Finally, we demonstrated a graph version of the model with the 1D wave equation.",
     "note": "Same idea without needing canonical coordinates, which suits a robot joint measured in plain angles.",
-    "status": "unread",
+    "status": "read",
     "added": "2026-12-02",
-    "my_notes": ""
+    "my_notes": "I feel like this one forces the model to fit the Lagrangian equations. A good thing I picked up from it was finally studying and understanding Lagrangians and Hamiltonians."
   },
   {
     "arxiv_id": "1907.04490",
