@@ -4,8 +4,9 @@
     "title": "Setting up the topic",
     "did": [
       "Chose a learning path that starts with low-dimensional systems (one joint: angle, velocity, motor command) and widens to latent world models from pixels and JEPA.",
-      "Collected 29 papers in six groups, ordered as a reading path. Titles, authors, dates and abstracts were taken from each paper's arXiv page. Conclusions have not been added yet.",
-      "The notes on each paper say why it is on the list. They are my own framing, written before reading the papers."
+      "Collected 29 papers in six groups, ordered as a reading path. Titles, authors, dates and abstracts were taken from each paper's arXiv page.",
+      "The notes on each paper say why it is on the list. They are my own framing, written before reading the papers.",
+      "Later the same day, added the closing section of each paper, extracted from its arXiv PDF. 16 of the 29 have a section titled Conclusion; the other 13 end with a Discussion, or in one case \"Lessons, Opportunities, and Risks\", and that section is used instead (each such paper says so in its note). Two-column PDFs mix up text order, so I repaired the broken ones by hand; the wording is as published, but a reading pass against the PDFs is still worth doing."
     ],
     "found": [],
     "papers_added": [
