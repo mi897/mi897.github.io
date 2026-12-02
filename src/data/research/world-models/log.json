@@ -50,5 +50,21 @@
       "Simulate a pendulum or a single motor-driven joint, fit a model from (state, action, next state) data, and plan with MPC through it.",
       "Add conclusions for the papers as they are read, and set their status."
     ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Reading pass: SINDy as a way to build sparse world models",
+    "did": [
+      "Read the first paper on the list, 1509.03580 (SINDy, sparse identification of nonlinear dynamics), and marked it read."
+    ],
+    "found": [
+      "The sparse approach is what stood out: fit only the few terms that matter and get a simple model of the system, which should hopefully run very efficiently on lightweight systems."
+    ],
+    "papers_added": [],
+    "open_questions": [],
+    "next_steps": [
+      "Explore sparse identification for building world models of my own systems.",
+      "Add each world model to its controller and use it for model predictive control."
+    ]
   }
 ]
