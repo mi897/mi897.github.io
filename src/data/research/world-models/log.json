@@ -66,5 +66,19 @@
       "Explore sparse identification for building world models of my own systems.",
       "Add each world model to its controller and use it for model predictive control."
     ]
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Reading pass: Hamiltonian and Lagrangian networks",
+    "did": [
+      "Read 1906.01563 (Hamiltonian Neural Networks) and 2003.04630 (Lagrangian Neural Networks) and marked both read."
+    ],
+    "found": [
+      "Both papers feel like they force the model to fit the Hamiltonian or Lagrangian equations.",
+      "A good outcome: I finally studied and understood Lagrangians and Hamiltonians."
+    ],
+    "papers_added": [],
+    "open_questions": [],
+    "next_steps": []
   }
 ]
