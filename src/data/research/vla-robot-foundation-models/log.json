@@ -1,0 +1,65 @@
+[
+  {
+    "date": "2026-12-07",
+    "title": "Setting up the topic",
+    "did": [
+      "Chose a learning path for vision-language-action (VLA) models and robot foundation models, starting from the base ideas (transformers, vision-language models, sequence-model and diffusion policies, language-model planners) before the VLAs themselves.",
+      "Collected 36 papers in seven groups, ordered as a reading path. Titles, authors, dates and abstracts were taken from each paper's arXiv page.",
+      "Scope: VLA and robot foundation model papers from the last three years (Dec 2023 to now), plus older base papers that the field is built on and that are very highly cited (Attention Is All You Need, ViT, CLIP, RT-1, RT-2, Diffusion Policy and similar). The older ones are there so the newer ones make sense. I could not pull citation counts (Semantic Scholar is blocked here), so 'highly cited' is my judgement and worth checking.",
+      "The notes on each paper say why it is on the list. They are my own framing, written before reading the papers.",
+      "Added the closing section of each paper, extracted from its arXiv PDF. 21 have a section titled Conclusion; the others end with a Discussion or similar, and that section is used instead (each such paper says so in its note). Two papers (Octo, DROID) have no usable conclusion section, so theirs is left empty. Two-column PDFs mix up text order, so the wording is as published but a reading pass against the PDFs is still worth doing."
+    ],
+    "found": [
+      "The list has two kinds of 'VLA' work: models that fine-tune a vision-language model to output actions (RT-2, OpenVLA), and models that add a separate action module trained with diffusion or flow matching (pi0, CogACT, GR00T N1). Worth comparing as I read."
+    ],
+    "papers_added": [
+      "1706.03762",
+      "2010.11929",
+      "2103.00020",
+      "2303.15343",
+      "2204.14198",
+      "2304.08485",
+      "2108.07258",
+      "2106.01345",
+      "2205.06175",
+      "2303.04137",
+      "2304.13705",
+      "2210.02747",
+      "2204.01691",
+      "2207.05608",
+      "2209.07753",
+      "2303.03378",
+      "2212.06817",
+      "2307.15818",
+      "2310.08864",
+      "2403.12945",
+      "2405.12213",
+      "2406.09246",
+      "2410.24164",
+      "2410.07864",
+      "2411.19650",
+      "2503.14734",
+      "2503.20020",
+      "2504.16054",
+      "2506.01844",
+      "2501.09747",
+      "2502.19645",
+      "2505.23705",
+      "2405.14093",
+      "2505.04769",
+      "2512.11362",
+      "2602.18532"
+    ],
+    "open_questions": [
+      "What exactly is a VLA: a vision-language model that outputs actions as text tokens, or any model that takes images and language and outputs actions? Where does Octo or Diffusion Policy fit?",
+      "Why discretise actions into tokens (RT-2, OpenVLA, FAST) when diffusion and flow-matching heads (pi0) give smooth continuous actions? What does each cost in speed and accuracy?",
+      "How much of the vision-language model's web knowledge survives robot training, and how much does that help on new objects and instructions?",
+      "How much do these models rely on the amount and variety of robot data (Open X-Embodiment, DROID) compared with the model architecture?"
+    ],
+    "next_steps": [
+      "Read the base group first (Attention Is All You Need, ViT, CLIP, LLaVA), then RT-1, RT-2 and OpenVLA in that order.",
+      "Pick one small open model (Octo or SmolVLA) and run it in simulation to see inputs and outputs for myself.",
+      "Check citation counts for the 2024 to 2026 papers and drop or add papers accordingly; a few strong 2026 VLA papers were not reviewed."
+    ]
+  }
+]
